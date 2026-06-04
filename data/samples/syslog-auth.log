@@ -1,0 +1,8 @@
+Mar 15 14:30:00 web-server-01 sshd[1234]: Accepted publickey for admin from 10.0.0.5 port 42567 ssh2
+Mar 15 14:30:01 web-server-01 systemd-logind[456]: New session 42 of user admin.
+Mar 15 14:35:00 web-server-01 sshd[5678]: Failed password for root from 192.168.1.100 port 43210 ssh2
+Mar 15 14:35:01 web-server-01 sshd[5678]: Failed password for root from 192.168.1.100 port 43211 ssh2
+Mar 15 14:35:02 web-server-01 sshd[5678]: Failed password for root from 192.168.1.100 port 43212 ssh2
+Mar 15 14:40:00 db-server-01 sshd[9012]: Accepted password for dbadmin from 10.0.0.10 port 44444 ssh2
+Mar 15 14:45:00 web-server-01 sudo[3456]: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/apt update
+Mar 15 14:50:00 web-server-01 sshd[1234]: session closed for user admin

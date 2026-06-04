@@ -1,0 +1,70 @@
+---
+id: SENTINEL-001
+name: Suspicious download-and-execute pattern
+version: "1.0.0"
+author: SENTINEL
+status: stable
+severity: 8
+confidence: high
+tactic: Execution
+technique: T1059.004
+description: >
+  Detects curl/wget downloading content that is then piped to bash or executed directly.
+  This is a common initial access and execution pattern.
+detection:
+  selection:
+    event_type: process.start
+    field_matchers:
+      - field: process.command_line
+        operator: contains
+        values:
+          - "curl"
+          - "wget"
+  condition: selection
+explanation_template: >
+  Download-and-execute detected: {process.command_line} on {host.hostname} by {actor.user}
+false_positive_estimate: medium
+false_positive_notes: Legitimate package installations may trigger this
+response_suggestions:
+  - Review the downloaded URL for known malicious indicators
+  - Check the parent process chain
+  - Verify if this is a scheduled task or automated deployment
+tags:
+  - execution
+  - initial-access
+  - t1059
+---
+id: SENTINEL-002
+name: Execution from temp directory
+version: "1.0.0"
+author: SENTINEL
+status: stable
+severity: 9
+confidence: high
+tactic: Execution
+technique: T1204
+description: >
+  Detects process execution from temporary directories (/tmp, /var/tmp, C:\Windows\Temp).
+  Legitimate software rarely executes from these locations.
+detection:
+  selection:
+    event_type: process.start
+    field_matchers:
+      - field: process.executable
+        operator: contains
+        values:
+          - "/tmp/"
+          - "/var/tmp/"
+          - "\\Temp\\"
+  condition: selection
+explanation_template: >
+  Temp directory execution: {process.executable} (PID: {process.pid}) on {host.hostname}
+false_positive_estimate: low
+response_suggestions:
+  - Immediately collect the binary for analysis
+  - Check file hash against known malware databases
+  - Review process ancestry
+tags:
+  - execution
+  - persistence
+  - t1204

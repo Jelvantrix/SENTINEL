@@ -1,0 +1,8 @@
+{"EventID": 4688, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:30:00Z", "User": "CORP\\admin", "Channel": "Security", "NewProcessName": "C:\\Windows\\System32\\cmd.exe", "CommandLine": "cmd.exe /c whoami"}
+{"EventID": 4688, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:30:05Z", "User": "CORP\\admin", "Channel": "Security", "NewProcessName": "C:\\Windows\\System32\\whoami.exe", "CommandLine": "whoami"}
+{"EventID": 4688, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:30:15Z", "User": "CORP\\admin", "Channel": "Security", "NewProcessName": "C:\\Windows\\System32\\net.exe", "CommandLine": "net user /domain"}
+{"EventID": 3, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:30:20Z", "User": "CORP\\admin", "Channel": "Security", "DestinationIp": "10.0.0.100", "DestinationPort": 443}
+{"EventID": 4688, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:31:00Z", "User": "CORP\\admin", "Channel": "Security", "NewProcessName": "C:\\Windows\\System32\\powershell.exe", "CommandLine": "powershell -ep bypass -e ZW5jb2RlZA=="}
+{"EventID": 4624, "Computer": "DC-01", "TimeCreated": "2024-03-15T14:31:30Z", "User": "CORP\\svc-backup", "Channel": "Security", "LogonType": 10}
+{"EventID": 4688, "Computer": "WS-42", "TimeCreated": "2024-03-15T14:32:00Z", "User": "CORP\\svc-backup", "Channel": "Security", "NewProcessName": "C:\\Windows\\Temp\\payload.exe", "CommandLine": "payload.exe"}
+{"EventID": 1, "Computer": "WS-42", "TimeCreated": "2024-03-15T14:32:05Z", "User": "CORP\\svc-backup", "Channel": "Microsoft-Windows-Sysmon/Operational", "Image": "C:\\Windows\\Temp\\payload.exe", "ParentImage": "C:\\Windows\\System32\\cmd.exe"}

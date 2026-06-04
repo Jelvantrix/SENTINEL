@@ -1,0 +1,22 @@
+[package]
+name = "sentinel-integration"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+sentinel-events = { path = "../../crates/sentinel-events" }
+sentinel-core = { path = "../../crates/sentinel-core" }
+sentinel-storage = { path = "../../crates/sentinel-storage" }
+sentinel-graph = { path = "../../crates/sentinel-graph" }
+sentinel-normalization = { path = "../../crates/sentinel-normalization" }
+sentinel-scoring = { path = "../../crates/sentinel-scoring" }
+sentinel-evidence = { path = "../../crates/sentinel-evidence" }
+sentinel-rules = { path = "../../crates/sentinel-rules" }
+sentinel-search = { path = "../../crates/sentinel-search" }
+
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+tokio = { workspace = true }
+tempfile = "3"

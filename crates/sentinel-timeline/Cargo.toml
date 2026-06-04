@@ -1,0 +1,16 @@
+[package]
+name = "sentinel-timeline"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sentinel-events = { path = "../sentinel-events" }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

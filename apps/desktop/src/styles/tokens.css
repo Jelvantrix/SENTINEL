@@ -1,0 +1,233 @@
+/* SENTINEL Design System — Tokens */
+/* Dual-theme: [data-theme="dark"] (default) and [data-theme="light"] */
+
+:root, [data-theme="dark"] {
+  /* Backgrounds — Charcoal (neutral gray, VS Code / JetBrains style) */
+  --s-bg-app: #1a1a1a;
+  --s-bg-primary: #1e1e1e;
+  --s-bg-secondary: #252526;
+  --s-bg-tertiary: #2d2d2d;
+  --s-bg-elevated: #333333;
+  --s-bg-surface: #2d2d2d;
+  --s-bg-hover: #3c3c3c;
+  --s-bg-active: #454545;
+  --s-bg-selected: rgba(99, 102, 241, 0.14);
+  --s-bg-overlay: rgba(0, 0, 0, 0.55);
+  --s-bg-sidebar: #222222;
+  --s-bg-topbar: #2a2a2a;
+  --s-bg-inspector: #252526;
+  --s-bg-panel: #262626;
+  --s-bg-input: #1e1e1e;
+  --s-bg-card: #292929;
+  --s-bg-badge: #333333;
+  --s-bg-code: #1b1b1b;
+  --s-bg-tooltip: #383838;
+  --s-bg-command: #252526;
+
+  /* Text */
+  --s-text-primary: #d4d4d4;
+  --s-text-secondary: #9d9d9d;
+  --s-text-muted: #6e6e6e;
+  --s-text-disabled: #555555;
+  --s-text-inverse: #1a1a1a;
+  --s-text-accent: #818cf8;
+  --s-text-link: #60a5fa;
+  --s-text-heading: #e8e8e8;
+
+  /* Borders */
+  --s-border: #3c3c3c;
+  --s-border-subtle: #303030;
+  --s-border-strong: #505050;
+  --s-border-focus: #6366f1;
+  --s-border-accent: rgba(99, 102, 241, 0.4);
+
+  /* Accent */
+  --s-accent: #6366f1;
+  --s-accent-hover: #818cf8;
+  --s-accent-muted: rgba(99, 102, 241, 0.15);
+  --s-accent-subtle: rgba(99, 102, 241, 0.08);
+  --s-accent-glow: 0 0 20px rgba(99, 102, 241, 0.12);
+
+  /* Severity */
+  --s-critical: #ef4444;
+  --s-critical-bg: rgba(239, 68, 68, 0.12);
+  --s-high: #f97316;
+  --s-high-bg: rgba(249, 115, 22, 0.12);
+  --s-medium: #eab308;
+  --s-medium-bg: rgba(234, 179, 8, 0.12);
+  --s-low: #22c55e;
+  --s-low-bg: rgba(34, 197, 94, 0.12);
+  --s-info: #3b82f6;
+  --s-info-bg: rgba(59, 130, 246, 0.12);
+
+  /* Status */
+  --s-online: #22c55e;
+  --s-offline: #ef4444;
+  --s-warning: #f59e0b;
+  --s-success: #10b981;
+
+  /* Shadows */
+  --s-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --s-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.35);
+  --s-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --s-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --s-shadow-glow: 0 0 12px rgba(99, 102, 241, 0.08);
+  --s-shadow-panel: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+  /* Scrollbar */
+  --s-scrollbar-track: #1e1e1e;
+  --s-scrollbar-thumb: #424242;
+  --s-scrollbar-hover: #555555;
+}
+
+[data-theme="light"] {
+  --s-bg-app: #f8fafc;
+  --s-bg-primary: #ffffff;
+  --s-bg-secondary: #f1f5f9;
+  --s-bg-tertiary: #e2e8f0;
+  --s-bg-elevated: #ffffff;
+  --s-bg-surface: #ffffff;
+  --s-bg-hover: #f1f5f9;
+  --s-bg-active: #e2e8f0;
+  --s-bg-selected: rgba(99, 102, 241, 0.08);
+  --s-bg-overlay: rgba(0, 0, 0, 0.3);
+  --s-bg-sidebar: #ffffff;
+  --s-bg-topbar: #ffffff;
+  --s-bg-inspector: #ffffff;
+  --s-bg-panel: #f8fafc;
+  --s-bg-input: #f1f5f9;
+  --s-bg-card: #ffffff;
+  --s-bg-badge: #e2e8f0;
+  --s-bg-code: #f1f5f9;
+  --s-bg-tooltip: #1e293b;
+  --s-bg-command: #ffffff;
+
+  --s-text-primary: #0f172a;
+  --s-text-secondary: #475569;
+  --s-text-muted: #94a3b8;
+  --s-text-disabled: #cbd5e1;
+  --s-text-inverse: #f1f5f9;
+  --s-text-accent: #4f46e5;
+  --s-text-link: #2563eb;
+  --s-text-heading: #0f172a;
+
+  --s-border: #e2e8f0;
+  --s-border-subtle: #f1f5f9;
+  --s-border-strong: #cbd5e1;
+  --s-border-focus: #6366f1;
+  --s-border-accent: rgba(99, 102, 241, 0.3);
+
+  --s-accent: #4f46e5;
+  --s-accent-hover: #6366f1;
+  --s-accent-muted: rgba(79, 70, 229, 0.1);
+  --s-accent-subtle: rgba(79, 70, 229, 0.05);
+  --s-accent-glow: 0 0 20px rgba(79, 70, 229, 0.08);
+
+  --s-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --s-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.08);
+  --s-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --s-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+  --s-shadow-glow: none;
+  --s-shadow-panel: 0 1px 4px rgba(0, 0, 0, 0.06);
+
+  --s-scrollbar-track: #f1f5f9;
+  --s-scrollbar-thumb: #cbd5e1;
+  --s-scrollbar-hover: #94a3b8;
+}
+
+/* === Typography === */
+:root {
+  --s-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --s-font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  --s-font-display: 'Inter', -apple-system, sans-serif;
+
+  --s-text-2xs: 10px;
+  --s-text-xs: 11px;
+  --s-text-sm: 12px;
+  --s-text-md: 13px;
+  --s-text-base: 14px;
+  --s-text-lg: 16px;
+  --s-text-xl: 18px;
+  --s-text-2xl: 22px;
+  --s-text-3xl: 28px;
+
+  --s-weight-normal: 400;
+  --s-weight-medium: 500;
+  --s-weight-semibold: 600;
+  --s-weight-bold: 700;
+
+  --s-leading-tight: 1.25;
+  --s-leading-normal: 1.5;
+  --s-leading-relaxed: 1.65;
+
+  --s-tracking-tight: -0.01em;
+  --s-tracking-normal: 0;
+  --s-tracking-wide: 0.02em;
+  --s-tracking-wider: 0.06em;
+  --s-tracking-widest: 0.1em;
+}
+
+/* === Spacing === */
+:root {
+  --s-0: 0;
+  --s-px: 1px;
+  --s-0_5: 2px;
+  --s-1: 4px;
+  --s-1_5: 6px;
+  --s-2: 8px;
+  --s-2_5: 10px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+}
+
+/* === Borders & Radius === */
+:root {
+  --s-radius-sm: 4px;
+  --s-radius-md: 6px;
+  --s-radius-lg: 8px;
+  --s-radius-xl: 12px;
+  --s-radius-2xl: 16px;
+  --s-radius-full: 9999px;
+}
+
+/* === Transitions === */
+:root {
+  --s-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --s-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --s-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --s-duration-fast: 100ms;
+  --s-duration-normal: 200ms;
+  --s-duration-slow: 300ms;
+  --s-duration-slower: 500ms;
+  --s-transition-fast: 100ms cubic-bezier(0.4, 0, 0.2, 1);
+  --s-transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --s-transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* === Layout === */
+:root {
+  --s-sidebar-width: 240px;
+  --s-sidebar-collapsed: 56px;
+  --s-topbar-height: 48px;
+  --s-inspector-width: 360px;
+  --s-panel-min: 200px;
+}
+
+/* === Z-Index === */
+:root {
+  --s-z-base: 0;
+  --s-z-dropdown: 100;
+  --s-z-sticky: 200;
+  --s-z-overlay: 300;
+  --s-z-modal: 400;
+  --s-z-popover: 500;
+  --s-z-command: 600;
+  --s-z-toast: 700;
+}

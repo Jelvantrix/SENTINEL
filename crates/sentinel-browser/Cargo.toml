@@ -1,0 +1,20 @@
+[package]
+name = "sentinel-browser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SENTINEL Secure Browser — multi-layer encrypted browsing with circuit isolation, fingerprint resistance, and traffic analysis protection. Exceeds Tor security model."
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+sha2 = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+rand = "0.8"
+aes-gcm = "0.10"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+
+[dev-dependencies]

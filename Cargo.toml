@@ -1,0 +1,96 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sentinel-core",
+    "crates/sentinel-events",
+    "crates/sentinel-ingestion",
+    "crates/sentinel-normalization",
+    "crates/sentinel-storage",
+    "crates/sentinel-graph",
+    "crates/sentinel-correlation",
+    "crates/sentinel-scoring",
+    "crates/sentinel-rules",
+    "crates/sentinel-evidence",
+    "crates/sentinel-response",
+    "crates/sentinel-export",
+    "crates/sentinel-plugin-sdk",
+    "crates/sentinel-search",
+    "crates/sentinel-adapters-linux",
+    "crates/sentinel-timeline",
+    "crates/sentinel-baseline",
+    "crates/sentinel-identity",
+    "crates/sentinel-assets",
+    "crates/sentinel-forensics",
+    "crates/sentinel-intel",
+    "crates/sentinel-analysis",
+    "crates/sentinel-hardening",
+    "crates/sentinel-analytics",
+    "crates/sentinel-integrations",
+    "crates/sentinel-adapters-windows",
+    "crates/sentinel-deception",
+    "crates/sentinel-sandbox",
+    "crates/sentinel-ai",
+    "crates/sentinel-ebpf",
+    "crates/sentinel-attack-sim",
+    "crates/sentinel-memory",
+    "crates/sentinel-dpi",
+    "crates/sentinel-zero-trust",
+    "crates/sentinel-supply-chain",
+    "crates/sentinel-autonomous",
+    "crates/sentinel-recon",
+    "crates/sentinel-exploit",
+    "crates/sentinel-webapp",
+    "crates/sentinel-network-attack",
+    "crates/sentinel-privesc",
+    "crates/sentinel-persistence",
+    "crates/sentinel-social",
+    "crates/sentinel-crypto-attack",
+    "crates/sentinel-cloud-pentest",
+    "crates/sentinel-report-gen",
+    "crates/sentinel-browser",
+    "tests/sentinel-integration",
+    "apps/desktop/src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/Jelvantrix/cybersecurity-lab-Cryptography-malware-analysis-ethical-hacking-forensics"
+
+[workspace.dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# UUID
+uuid = { version = "1", features = ["v4", "v7", "serde"] }
+
+# Date/time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Error handling
+thiserror = "1"
+anyhow = "1"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+
+# Storage
+rusqlite = { version = "0.31", features = ["bundled", "serde_json"] }
+
+# Graph
+petgraph = "0.6"
+
+# Search
+tantivy = "0.22"
+
+# Hashing
+sha2 = "0.10"
+
+# Config
+toml = "0.8"

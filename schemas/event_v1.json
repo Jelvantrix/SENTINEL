@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sentinel/event/v1",
+  "title": "SENTINEL Normalized Event",
+  "description": "The canonical event schema for the SENTINEL cyber defense platform",
+  "type": "object",
+  "required": ["event_id", "schema_version", "event_class", "event_type", "timestamp", "ingestion_timestamp", "host", "actor", "source"],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID v7 (time-ordered) unique event identifier"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "event_class": {
+      "type": "string",
+      "enum": ["process", "file", "network", "identity", "registry", "system"]
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "process.start", "process.stop", "process.inject",
+        "file.create", "file.modify", "file.delete", "file.read", "file.rename",
+        "network.connect", "network.listen", "network.dns",
+        "identity.login", "identity.logout", "identity.privilege_change",
+        "registry.create", "registry.modify", "registry.delete",
+        "config.change"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "host": {
+      "type": "object",
+      "required": ["hostname", "os"],
+      "properties": {
+        "hostname": { "type": "string" },
+        "ip": { "type": ["string", "null"] },
+        "asset_id": { "type": ["string", "null"], "format": "uuid" },
+        "os": { "type": "string", "enum": ["windows", "linux", "macos", "unknown"] }
+      }
+    },
+    "actor": {
+      "type": "object",
+      "properties": {
+        "user": { "type": ["string", "null"] },
+        "uid": { "type": ["integer", "null"] },
+        "is_elevated": { "type": "boolean" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_type", "name", "parser_version", "collection_host"],
+      "properties": {
+        "source_type": { "type": "string", "enum": ["syslog", "linux_audit", "windows_evtx", "zeek", "procfs", "manual"] },
+        "name": { "type": "string" },
+        "parser_version": { "type": "string" },
+        "collection_host": { "type": "string" }
+      }
+    }
+  }
+}

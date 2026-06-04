@@ -1,0 +1,14 @@
+[package]
+name = "sentinel-correlation"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sentinel-events = { path = "../sentinel-events" }
+sentinel-rules = { path = "../sentinel-rules" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

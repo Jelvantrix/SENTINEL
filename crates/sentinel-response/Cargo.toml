@@ -1,0 +1,13 @@
+[package]
+name = "sentinel-response"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sentinel-events = { path = "../sentinel-events" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

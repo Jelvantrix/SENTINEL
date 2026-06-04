@@ -1,0 +1,34 @@
+[package]
+name = "sentinel-desktop"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+uuid = { version = "1", features = ["v4", "v7"] }
+chrono = { version = "0.4", features = ["serde"] }
+sentinel-core = { path = "../../../crates/sentinel-core" }
+sentinel-events = { path = "../../../crates/sentinel-events" }
+sentinel-storage = { path = "../../../crates/sentinel-storage" }
+sentinel-graph = { path = "../../../crates/sentinel-graph" }
+sentinel-normalization = { path = "../../../crates/sentinel-normalization" }
+sentinel-ingestion = { path = "../../../crates/sentinel-ingestion" }
+sentinel-search = { path = "../../../crates/sentinel-search" }
+sentinel-timeline = { path = "../../../crates/sentinel-timeline" }
+sentinel-scoring = { path = "../../../crates/sentinel-scoring" }
+sentinel-rules = { path = "../../../crates/sentinel-rules" }
+sentinel-evidence = { path = "../../../crates/sentinel-evidence" }
+sentinel-baseline = { path = "../../../crates/sentinel-baseline" }
+sentinel-response = { path = "../../../crates/sentinel-response" }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

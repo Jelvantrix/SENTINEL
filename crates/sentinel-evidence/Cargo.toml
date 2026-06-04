@@ -1,0 +1,18 @@
+[package]
+name = "sentinel-evidence"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sentinel-events = { path = "../sentinel-events" }
+sentinel-storage = { path = "../sentinel-storage" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+sha2 = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"
